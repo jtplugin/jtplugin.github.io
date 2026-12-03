@@ -21,6 +21,9 @@ Generate parametric bevel gear solids in Autodesk® Fusion®. Free trial: up to 
 ### [JT Flat Layout](fusion-flat-layout/)
 Unroll an Autodesk® Fusion® component into a flat, laser-ready layout in one click. Free trial: up to 5 panels, DXF export. Upgrade for kerf compensation and SVG.
 
+### [JT Arbitrary Axis](fusion-arbitrary-axis/)
+Create a construction axis from any point by azimuth and elevation angles, with live preview, on-canvas manipulators and support for parametric expressions.
+
 ---
 
 ## Legal
