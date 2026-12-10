@@ -29,7 +29,7 @@ Create a construction axis from any point by azimuth and elevation angles, with 
 ## Legal
 
 - [Privacy Policy](privacy-policy.md)
-- [Terms of Service](terms.md)
+- [Support and Intended Use](terms.md)
 - [Security Policy](security.md)
 
 ---

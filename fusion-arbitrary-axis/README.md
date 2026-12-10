@@ -14,7 +14,7 @@
 
 ---
 
-[Privacy Policy](https://jtplugin.github.io/privacy-policy) · [Terms of Service](https://jtplugin.github.io/terms) · [Support](mailto:info@jtplugin.it)
+[Privacy Policy](https://jtplugin.github.io/privacy-policy) · [Support and Intended Use](https://jtplugin.github.io/terms) · [Support](mailto:info@jtplugin.it)
 
 ---
 

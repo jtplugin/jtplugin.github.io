@@ -63,4 +63,4 @@ If the licence is not detected, use **Refresh Entitlement** from the add-in menu
 
 ---
 
-**[← Back to JT Box Joint](README.md)** · **[Terms of Service](https://jtplugin.github.io/terms)** · **[Privacy Policy](https://jtplugin.github.io/privacy-policy)**
+**[← Back to JT Box Joint](README.md)** · **[Support and Intended Use](https://jtplugin.github.io/terms)** · **[Privacy Policy](https://jtplugin.github.io/privacy-policy)**

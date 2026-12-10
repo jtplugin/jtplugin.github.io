@@ -41,4 +41,4 @@ If a vulnerability is being actively exploited, we also inform affected users di
 
 ---
 
-**© 2026 Giovanni Tommasi — JT Plugin Development.** Contact: [info@jtplugin.it](mailto:info@jtplugin.it) · [Terms of Service](terms.md) · [Privacy Policy](privacy-policy.md)
+**© 2026 Giovanni Tommasi — JT Plugin Development.** Contact: [info@jtplugin.it](mailto:info@jtplugin.it) · [Support and Intended Use](terms.md) · [Privacy Policy](privacy-policy.md)

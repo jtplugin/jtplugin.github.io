@@ -83,7 +83,7 @@ JT Bevel Gears is a design aid: it creates and modifies geometry inside your Aut
 - **Keep your work saved.** Save and version your design; use Undo or the Fusion version history if a result is not what you expect.
 - **Install updates.** Updates, security fixes included, are free for license holders and are not installed automatically.
 
-Full conditions: [Terms of Service](https://jtplugin.github.io/terms), sections «Intended Use» and «Disclaimers and Limitations».
+The license is the Autodesk Design and Make Marketplace [Standard End User Agreement](https://appstore.autodesk.com/assets/public/legal/StandardEUA.pdf). Intended use and support: [Support and Intended Use](https://jtplugin.github.io/terms).
 
 ---
 
@@ -103,4 +103,5 @@ Copyright 2026 Giovanni Tommasi — JT Plugin Development.
 All rights reserved. Licensed via Autodesk App Store.
 
 - [Privacy Policy](https://jtplugin.github.io/privacy-policy)
-- [Terms of Service](https://jtplugin.github.io/terms)
+- [License: Autodesk Standard End User Agreement](https://appstore.autodesk.com/assets/public/legal/StandardEUA.pdf)
+- [Support and Intended Use](https://jtplugin.github.io/terms)

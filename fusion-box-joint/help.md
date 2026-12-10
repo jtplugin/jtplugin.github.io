@@ -163,7 +163,7 @@ JT Box Joint is a design aid: it creates and modifies geometry inside your Autod
 - **Keep your work saved.** Save and version your design; use Undo or the Fusion version history if a result is not what you expect.
 - **Install updates.** Updates, security fixes included, are free for license holders and are not installed automatically.
 
-Full conditions: [Terms of Service](https://jtplugin.github.io/terms), sections «Intended Use» and «Disclaimers and Limitations».
+The license is the Autodesk Design and Make Marketplace [Standard End User Agreement](https://appstore.autodesk.com/assets/public/legal/StandardEUA.pdf). Intended use and support: [Support and Intended Use](https://jtplugin.github.io/terms).
 
 ---
 
@@ -179,11 +179,11 @@ Full conditions: [Terms of Service](https://jtplugin.github.io/terms), sections 
 
 **Copyright © 2025 Giovanni Tommasi — JT Plugin Development**
 
-This software is distributed through the Autodesk App Store under the terms specified in our Terms of Service. By using this plugin you agree to our Privacy Policy and Terms of Service.
+The license for this plugin is governed by the Autodesk Design and Make Marketplace [Standard End User Agreement](https://appstore.autodesk.com/assets/public/legal/StandardEUA.pdf).
 
 - [Privacy Policy](https://jtplugin.github.io/privacy-policy)
-- [Terms of Service](https://jtplugin.github.io/terms)
-
+- [License: Autodesk Standard End User Agreement](https://appstore.autodesk.com/assets/public/legal/StandardEUA.pdf)
+- [Support and Intended Use](https://jtplugin.github.io/terms)
 ---
 
 *This documentation covers version 1.0.0 of JT Box Joint. For the latest updates, check the [Autodesk App Store](#) or the [GitHub repository](https://github.com/jtplugin/fusion-box-joint).*

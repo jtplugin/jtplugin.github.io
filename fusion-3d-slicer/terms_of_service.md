@@ -1,12 +1,12 @@
-# Terms of Service - JT 3D Slicer
+# Support and Intended Use - JT 3D Slicer
 
-**Last Updated:** November 5, 2026
+**Last Updated:** December 10, 2026
 
-The terms of service for JT 3D Slicer are now the common Terms of Service of JT Plugin Development, which apply to all our plugins:
+The license for this plugin is governed by the Autodesk Design and Make Marketplace [Standard End User Agreement](https://appstore.autodesk.com/assets/public/legal/StandardEUA.pdf). This page does not replace it: it describes our support.
 
-**[https://jtplugin.github.io/terms](https://jtplugin.github.io/terms)**
+Intended use, support period, security updates, how to report a vulnerability and privacy are described on the common page for all our plugins:
 
-They replace the plugin-specific terms previously published on this page (effective January 15, 2025).
+**[Support and Intended Use — JT Plugin Development](https://jtplugin.github.io/terms)**
 
 Plugin features and the end of the security support period: [JT 3D Slicer help](help).
 
