@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** 06/11/2026
+**Last updated:** 10/12/2026
 
 ## 1. Data Controller
 
@@ -64,6 +64,18 @@ When you download, install, evaluate, or purchase our plugin via a third-party m
 * Transaction reference information (where applicable)
 
 We do not collect additional personal data beyond what is provided by the marketplace.
+
+### 4.1 User Register for Update and Security Notices
+
+We keep a register of the people who download or buy our Fusion plugins, so that we can notify them. Because this data does not come from you directly, this section gives the information required by Article 14 GDPR.
+
+* **Data kept:** email address, country, plugin, date and time of the download or purchase, and price paid. We do not keep names, company, job role or language, even when the marketplace provides them.
+* **Sources:** the download report of Autodesk's Publisher Corner, and the payment notifications (PayPal) forwarded by Autodesk Marketplace, which give the email address of the payer.
+* **Purpose (the only one):** to tell users about new versions, security vulnerabilities or incidents, and the end of a plugin's support period. We do not use the register for marketing and we do not share it with third parties.
+* **Legal basis:** in our understanding, which has not been reviewed by a lawyer, the obligations to inform users set by Regulation (EU) 2024/2847 (Cyber Resilience Act), together with our legitimate interest in informing the people who use our products.
+* **Retention:** until the end of the plugin's support period, stated on its help page, plus 6 months. The data is then deleted automatically.
+* **Storage:** on a server we operate in the European Union, with restricted access and encrypted backups.
+* **Your rights:** you can ask for access, rectification or erasure, or object to this processing, by writing to [info@jtplugin.it](mailto:info@jtplugin.it). Security notices that the law requires us to send are not optional, so we may still send them after an objection.
 
 ---
 
