@@ -10,7 +10,11 @@
 
 ---
 
-JT Bevel Gears Pro generates straight bevel gears in Autodesk® Fusion® and assembles them into working pairs. Set the tooth parameters, pick where the gear goes and click OK: you get a native solid body, with its rotation axis and a clean timeline group.
+AI Ready — JT Bevel Gears Pro generates straight bevel gears in Autodesk® Fusion® and assembles them into working pairs. Set the tooth parameters, pick where the gear goes and click OK: you get a native solid body, with its rotation axis and a clean timeline group.
+
+**AI Ready**
+
+Autodesk Assistant, and AI agents connected to the Fusion MCP server, can use JT Bevel Gears for you: create gears, generate the mating gear, link two gears, list the gears in the design, all without opening the dialog. They call the plugin's public Python API (module jt_ai); your license applies exactly as in the dialog. The Help, section «For AI agents», has a ready prompt for the Assistant. Agentic use of Autodesk Assistant consumes your Autodesk Flex tokens.
 
 **Tooth geometry**
 

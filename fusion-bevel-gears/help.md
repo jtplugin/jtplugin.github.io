@@ -8,7 +8,7 @@
 
 ## 📋 Overview
 
-Try straight bevel gears in Autodesk® Fusion® with true tooth geometry. Free trial: up to 3 gears per session, 45° cone angle, 12, 18 or 24 teeth.
+AI Ready. Try straight bevel gears in Autodesk® Fusion® with true tooth geometry. Free trial: up to 3 gears per session, 45° cone angle, 12, 18 or 24 teeth.
 
 ---
 
@@ -60,6 +60,35 @@ Try straight bevel gears in Autodesk® Fusion® with true tooth geometry. Free t
 | Gear generations per session | Unlimited | Unlimited | 3 |
 | Cone angle (δ) | Full range | Full range | 45° only |
 | Tooth count (z) | Full range | Full range | z ∈ {12, 18, 24} |
+
+---
+
+<a id="for-ai-agents"></a>
+
+## 🤖 For AI agents (AI Ready)
+
+JT Bevel Gears is AI Ready: Autodesk Assistant (agentic mode) and AI agents connected to the Fusion MCP server can use it without opening the dialog, through the public Python module `jt_ai` that the add-in registers when Fusion starts. Your license applies exactly as in the dialog: Trial limits included. Functions: `create_gear` (all versions), `list_gears` (all versions), `mate_gear` and `link_gears` (Pro). Lengths in mm, angles in degrees. The agent never opens or closes Fusion commands. Agentic use of Autodesk Assistant consumes your Autodesk Flex tokens.
+
+**Prompt for Autodesk Assistant** (copy it into the Assistant chat):
+
+```text
+Use the jt_ai Python module of the JT plugins. First run a script that prints jt_ai.emit(jt_ai.plugin('bevel_gears', api=1).describe()) and read the functions. Then create a bevel gear with 18 teeth, module 2.5 mm, pitch cone angle 45 degrees and face width 12 mm, centered on the origin of the XY plane.
+```
+
+**Script example** (what the agent runs through the Fusion MCP `execute` tool):
+
+```python
+import adsk.core, adsk.fusion
+import jt_ai
+
+def run(_context: str):
+    design = adsk.fusion.Design.cast(adsk.core.Application.get().activeProduct)
+    root = design.rootComponent
+    sketch = root.sketches.add(root.xYConstructionPlane)
+    point = sketch.sketchPoints.add(adsk.core.Point3D.create(0, 0, 0))
+    bg = jt_ai.plugin('bevel_gears', api=1)
+    jt_ai.emit(bg.create_gear(z=18, m=2.5, delta=45, b=12, point=point))
+```
 
 ---
 
