@@ -4,34 +4,45 @@
 
 [![License](https://img.shields.io/badge/license-Proprietary-red.svg)](https://jtplugin.github.io/privacy-policy)
 [![Fusion](https://img.shields.io/badge/Fusion-2.0.18000%2B-blue.svg)](https://apps.autodesk.com)
-[![Version](https://img.shields.io/badge/version-1.0.0-green.svg)](https://jtplugin.github.io/fusion-bevel-gears/)
+[![Version](https://img.shields.io/badge/version-1.33.0-green.svg)](https://jtplugin.github.io/fusion-bevel-gears/)
 
 <br clear="left">
 
 ---
 
-JT Bevel Gears Pro lets you generate accurate bevel gear solids inside Autodesk® Fusion® without leaving your design environment. Set your parameters, position the gear on any point or face, and click Generate.
+JT Bevel Gears Pro generates straight bevel gears in Autodesk® Fusion® and assembles them into working pairs. Set the tooth parameters, pick where the gear goes and click OK: you get a native solid body, with its rotation axis and a clean timeline group.
 
-**Key features**
-- Full parametric control: number of teeth (z), external module (m), pitch cone angle (δ), pressure angle (α), face width (b)
-- Real-time SVG preview — isometric + top + side views update live as you type
-- Two positioning modes: base-center (place the gear on its back face) or apex (position from the cone vertex with a reference plane)
-- Involute tooth profile with automatic chord-accuracy control (or manual override)
-- Automatic rotation axes generated after each gear
-- Custom gear naming from the UI
-- Feature grouping in the Fusion timeline for a clean, editable history
-- Generates a native Fusion solid body, ready for further modeling, assemblies and simulation
+**Tooth geometry**
 
-**Bevel Gear Mate (Pro exclusive)**
-Generate a mating bevel gear (R2) directly from an existing R1 gear. The mate command reads R1's geometry and places R2 in the correct meshing position automatically.
+Teeth are built on the geometry of a real bevel gear: tooth height measured normal to the pitch cone, involute flanks taken from the Tredgold virtual gear, tooth ends on the back and front cones, with the face width measured along the pitch cone as in a technical drawing. Tooth profiles are approximated with an automatic chord-accuracy control (or a manual setting).
 
-**Typical workflow**
-1. Open the Create panel in the Solid workspace
-2. Click JT Bevel Gears
-3. Configure parameters in the palette — preview updates live
-4. Select the placement point (and optionally a reference plane)
-5. Click Generate
-6. Use Bevel Gear Mate to add the mating gear in one step
+**What you can do**
+- Parametric gear: number of teeth (z), module (m), pitch cone angle (δ), pressure angle (α), face width (b), with a live SVG preview
+- Place the gear from the center of its base or from the cone apex on a reference plane
+- Backlash and phase, so the pair meshes with the clearance you choose
+- Tip chamfer and root fillet, cut with the tooth space
+- Hub and through bore on the same body
+- Flat faces: trims the gear between two planes normal to its axis, with the trade-off shown in numbers
+- **Bevel Gear Mate**: creates the mating gear from an existing one and puts it in mesh, at any shaft angle, with optional rotation joints
+- **Bevel Gear Link**: links two existing gears, with joints and a motion link
+- **Convert 1.0 Gears**: updates gears made with version 1.0 to the current geometry
+
+JT Bevel Gears produces tooth geometry only: it does not rate gears for load, speed or service life. Check dimensions, meshing and strength before manufacturing (see Intended Use and Limitations in the help).
+
+**Compare editions**
+
+| | Trial | LT | Pro |
+|---|---|---|---|
+| Bevel gear generation with live preview | ✓ | ✓ | ✓ |
+| Flat faces option | ✓ | ✓ | ✓ |
+| Convert 1.0 Gears | ✓ | ✓ | ✓ |
+| Any tooth count and cone angle, unlimited gears | — | ✓ | ✓ |
+| Apex placement, gear axis, naming, timeline group | — | ✓ | ✓ |
+| Backlash and phase | — | — | ✓ |
+| Tip chamfer and root fillet | — | — | ✓ |
+| Hub and bore | — | — | ✓ |
+| Bevel Gear Mate | — | — | ✓ |
+| Bevel Gear Link with joints | — | — | ✓ |
 
 ---
 
@@ -44,17 +55,20 @@ Generate a mating bevel gear (R2) directly from an existing R1 gear. The mate co
 | Feature | Pro | LT | Trial |
 |---------|---|---|---|
 | Auto rotation axes | ✅ | ✅ | ❌ |
-| Auto rotation references | ✅ | ❌ | ❌ |
 | Apex positioning mode | ✅ | ✅ | Base center only |
 | Custom gear naming | ✅ | ✅ | Fixed default name |
 | Timeline feature grouping | ✅ | ✅ | Not grouped |
+| Profile backlash | ✅ | Not available | Not available |
+| Tooth phase (clocking) | ✅ | Not available | Not available |
+| Tooth finishing (tip chamfer + root fillet) | ✅ | Not available | Not available |
+| Hub and bore | ✅ | Not available | Not available |
 | Gear generations per session | Unlimited | Unlimited | 3 |
 | Cone angle (δ) | Full range | Full range | 45° only |
 | Tooth count (z) | Full range | Full range | z ∈ {12, 18, 24} |
 
 ---
 
-[Privacy Policy](https://jtplugin.github.io/privacy-policy) · [Support and Intended Use](https://jtplugin.github.io/terms) · [Support](mailto:info@jtplugin.it)
+[Privacy Policy](https://jtplugin.github.io/privacy-policy) · [License](https://appstore.autodesk.com/assets/public/legal/StandardEUA.pdf) · [Support and Intended Use](https://jtplugin.github.io/terms) · [Support](mailto:info@jtplugin.it)
 
 ---
 

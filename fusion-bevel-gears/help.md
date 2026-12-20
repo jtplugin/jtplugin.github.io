@@ -1,6 +1,6 @@
 <!-- GENERATED FROM .appstore/metadata.json; DO NOT EDIT BY HAND -->
 
-# JT Bevel Gears Help — v1.3.0
+# JT Bevel Gears Help — v1.33.0
 
 **Developer**: Giovanni Tommasi · **Support**: [info@jtplugin.it](mailto:info@jtplugin.it)
 
@@ -8,32 +8,40 @@
 
 ## 📋 Overview
 
-Generate parametric bevel gear solids in Autodesk® Fusion®. Free trial: up to 3 gears per session, restricted angle and tooth-count ranges. Upgrade for full access.
+Try straight bevel gears in Autodesk® Fusion® with true tooth geometry. Free trial: up to 3 gears per session, 45° cone angle, 12, 18 or 24 teeth.
 
 ---
 
 ## 🚀 Quick Start
 
-1. Open the Solid workspace in Autodesk® Fusion® and click **JT Bevel Gears** in the Create panel.
-2. Configure tooth geometry (z, m, δ, α, b) in the left panel — derived values and SVG preview update live.
-3. Select a positioning mode and placement point in the Fusion dialog.
+1. Open the Solid workspace in Autodesk® Fusion® and click **JT Bevel Gears** in the JT PLUGINS tab or in the Create panel.
+2. Enter the tooth parameters (z, m, δ, α, b) in the palette: derived values and the SVG preview update as you type.
+3. Choose the placement (Center of base or Apex) and select the point, and the plane for Apex, in the Fusion dialog.
 4. Click **OK** to generate the bevel gear solid body.
+5. Pro: use **Bevel Gear Mate** to generate the mating gear in mesh, or **Bevel Gear Link** to link two existing gears.
 
 ---
 
 ## 📐 Parameters
 
-- **Number of Teeth (z)**: Number of gear teeth. Trial: restricted to a limited range.
-- **Module (m)**: External module — controls tooth size and gear diameter.
-- **Pitch Cone Angle (δ)**: Half-angle of the pitch cone. Trial: restricted to a subset of values.
-- **Pressure Angle (α)**: Standard tooth profile angle.
-- **Face Width (b)**: Width of the gear tooth along the pitch cone.
-- **Base Center positioning**: Place the gear centered on a construction or sketch point, axis along component Z.
-- **Apex positioning** *(LT+)*: Position the gear from the cone vertex with a reference plane.
-- **Automatic Rotation Axes** *(LT+)*: Generates rotation axes automatically after each gear creation.
-- **Gear Naming** *(LT+)*: Set a custom name for the generated gear from the UI.
-- **Feature Grouping** *(LT+)*: Groups generated features in the Fusion timeline for a clean, editable history.
-- **Bevel Gear Mate** *(Pro only)*: Generate a mating R2 gear from an existing R1 — reads R1 geometry and places R2 in correct mesh position.
+- **Number of Teeth (z)**: Number of gear teeth. Trial: 12, 18 or 24.
+- **Module (m)**: Module at the outer end of the teeth: controls tooth size and gear diameter. Tooth height is 2.2·m (addendum m, dedendum 1.2·m), measured normal to the pitch cone.
+- **Pitch Cone Angle (δ)**: Half-angle of the pitch cone. For a pair, the two cone angles add up to the shaft angle. Trial: 45° only.
+- **Pressure Angle (α)**: Pressure angle of the involute tooth flank.
+- **Face Width (b)**: Tooth width measured along the pitch cone, from the outer to the inner end of the teeth.
+- **Center of base placement**: The gear sits on its back face, centered on the selected sketch point.
+- **Apex placement** *(LT+)*: The cone apex goes on the selected point, with the axis normal to the selected plane.
+- **Flat faces**: Trims the gear with two planes normal to the axis, with optional offsets. The dialog shows the face width lost and the shorter tooth at the heel: the gear is weaker under load.
+- **Gear axis and apex point** *(LT+)*: A construction axis «Gear axis» and a point «Gear apex» are created with each gear.
+- **Gear name** *(LT+)*: Custom name of the gear; without it the gear is named «Bevel Gear».
+- **Timeline group** *(LT+)*: All the features of a gear are grouped in the timeline under its name.
+- **Backlash** *(Pro only)*: Clearance of the pair, split between the two gears.
+- **Phase** *(Pro only)*: Rotation of the teeth around the axis, to align a gear with its mate.
+- **Tip chamfer and root fillet** *(Pro only)*: Chamfer on the tooth tip and fillet at the root, cut with the tooth space and measured at the outer end of the tooth. 0 = none. The dialog reports the maximum allowed values.
+- **Hub and bore** *(Pro only)*: Hub diameter and length on the front face, and a through bore on the axis. 0 = none.
+- **Bevel Gear Mate** *(Pro only)*: Generates the mating gear (R2) from an existing gear (R1), already in mesh at the shaft angle given by the two cone angles, with optional rotation joints.
+- **Bevel Gear Link** *(Pro only)*: Links two existing gears so that they mesh, with optional container component, rotation joints and motion link.
+- **Convert 1.0 Gears**: Converts gears made with version 1.0 to the current tooth geometry, keeping apex and axis. Offered when a document with such gears is opened, and available any time in the JT PLUGINS tab.
 
 ---
 
@@ -42,10 +50,13 @@ Generate parametric bevel gear solids in Autodesk® Fusion®. Free trial: up to 
 | Feature | Pro | LT | Trial |
 |---------|---|---|---|
 | Auto rotation axes | ✅ | ✅ | ❌ |
-| Auto rotation references | ✅ | ❌ | ❌ |
 | Apex positioning mode | ✅ | ✅ | Base center only |
 | Custom gear naming | ✅ | ✅ | Fixed default name |
 | Timeline feature grouping | ✅ | ✅ | Not grouped |
+| Profile backlash | ✅ | Not available | Not available |
+| Tooth phase (clocking) | ✅ | Not available | Not available |
+| Tooth finishing (tip chamfer + root fillet) | ✅ | Not available | Not available |
+| Hub and bore | ✅ | Not available | Not available |
 | Gear generations per session | Unlimited | Unlimited | 3 |
 | Cone angle (δ) | Full range | Full range | 45° only |
 | Tooth count (z) | Full range | Full range | z ∈ {12, 18, 24} |
@@ -54,21 +65,25 @@ Generate parametric bevel gear solids in Autodesk® Fusion®. Free trial: up to 
 
 ## 🛠️ Troubleshooting
 
-**Generation fails with a geometry error**
+**Generate is disabled or an error is shown in the summary**
 
-Check that module (m) and face width (b) are within valid range for the chosen tooth count and cone angle. Very small modules with many teeth can exceed Fusion geometry limits.
+The summary lists the parameter that is out of range for this gear (for example a chamfer or hub larger than the tooth allows). Change that value: the gear is not generated until the inputs are valid.
 
-**SVG preview not updating**
+**Generation fails**
 
-Click into another parameter field to trigger recalculation. If the issue persists, close and reopen the palette.
+Nothing is left in the design: the add-in undoes the partial gear and shows the reason. Check the reported step and the selected point or plane.
+
+**The component already contains a gear**
+
+Each gear needs its own component. Select a point in another component, or in a hybrid design tick Create as new component.
+
+**A gear made with version 1.0 is rejected by Mate or Link**
+
+Gears made with version 1.0 have a different tooth geometry. Convert them with Convert 1.0 Gears in the JT PLUGINS tab, then check dimensions and meshing.
 
 **Trial session limit reached (3 gears)**
 
-The Trial version allows up to 3 gear generations per Fusion session. Restart Fusion to reset the counter, or upgrade to LT/Pro for unlimited generations.
-
-**Gear placed at wrong position**
-
-Verify the selected placement point is a valid construction point. In Base Center mode the gear axis follows the active component Z direction.
+The Trial generates up to 3 gears per Fusion session. Restart Fusion to start a new session, or upgrade to LT or Pro.
 
 ---
 
