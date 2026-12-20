@@ -14,7 +14,7 @@ Try straight bevel gears in Autodesk® Fusion® with true tooth geometry. Free t
 
 ## 🚀 Quick Start
 
-1. Open the Solid workspace in Autodesk® Fusion® and click **JT Bevel Gears** in the JT PLUGINS tab or in the Create panel.
+1. Open the Solid workspace in Autodesk® Fusion® and click **JT Bevel Gears** in the JT PLUGIN tab or in the Create panel.
 2. Enter the tooth parameters (z, m, δ, α, b) in the palette: derived values and the SVG preview update as you type.
 3. Choose the placement (Center of base or Apex) and select the point, and the plane for Apex, in the Fusion dialog.
 4. Click **OK** to generate the bevel gear solid body.
@@ -41,7 +41,7 @@ Try straight bevel gears in Autodesk® Fusion® with true tooth geometry. Free t
 - **Hub and bore** *(Pro only)*: Hub diameter and length on the front face, and a through bore on the axis. 0 = none.
 - **Bevel Gear Mate** *(Pro only)*: Generates the mating gear (R2) from an existing gear (R1), already in mesh at the shaft angle given by the two cone angles, with optional rotation joints.
 - **Bevel Gear Link** *(Pro only)*: Links two existing gears so that they mesh, with optional container component, rotation joints and motion link.
-- **Convert 1.0 Gears**: Converts gears made with version 1.0 to the current tooth geometry, keeping apex and axis. Offered when a document with such gears is opened, and available any time in the JT PLUGINS tab.
+- **Convert 1.0 Gears**: Converts gears made with version 1.0 to the current tooth geometry, keeping apex and axis. Offered when a document with such gears is opened, and available any time in the JT PLUGIN tab.
 
 ---
 
@@ -79,7 +79,7 @@ Each gear needs its own component. Select a point in another component, or in a 
 
 **A gear made with version 1.0 is rejected by Mate or Link**
 
-Gears made with version 1.0 have a different tooth geometry. Convert them with Convert 1.0 Gears in the JT PLUGINS tab, then check dimensions and meshing.
+Gears made with version 1.0 have a different tooth geometry. Convert them with Convert 1.0 Gears in the JT PLUGIN tab, then check dimensions and meshing.
 
 **Trial session limit reached (3 gears)**
 
